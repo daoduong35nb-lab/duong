@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kinh tế - News 24h</title>
+    <link rel="stylesheet" href="../CSS/style.css">
+</head>
+<body>
+    <header class="top-header">
+        <div class="top-inner">
+            <div class="logo">News 24h</div>
+
+            <div class="header-right">
+                <div class="search-box">
+                    <input type="text" placeholder="Tìm kiếm tin tức...">
+                    <button>Tìm</button>
+                </div>
+
+                <div class="auth-buttons" id="authButtons">
+                    <button onclick="openLogin()">Đăng nhập</button>
+                    <button onclick="openRegister()">Đăng ký</button>
+                </div>
+
+                <div class="auth-buttons hidden" id="userButtons">
+                    <span id="helloUser"></span>
+                    <button onclick="logout()">Đăng xuất</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <nav class="main-menu">
+        <ul>
+            <li><a href="index.html">Trang chủ</a></li>
+            <li><a href="thoisu.html">Thời sự</a></li>
+            <li><a href="thethao.html">Thể thao</a></li>
+            <li><a href="congnghe.html">Công nghệ</a></li>
+            <li><a href="giaitri.html">Giải trí</a></li>
+            <li><a href="thegioi.html">Thế giới</a></li>
+            <li><a href="doisong.html">Đời sống</a></li>
+            <li><a href="dulich.html">Du lịch</a></li>
+            <li><a href="kinhte.html">Kinh tế</a></li>
+            <li><a href="giaoduc.html">Giáo dục</a></li>
+            <li><a href="lienhe.html">Liên hệ</a></li>
+        </ul>
+    </nav>
+
+    <main class="container">
+        <div class="profile-box" id="profileBox">
+            <h3>Thông tin tài khoản cá nhân</h3>
+            <p><b>Tên đăng nhập:</b> <span id="profileName"></span></p>
+            <p><b>Trạng thái:</b> Đang đăng nhập</p>
+        </div>
+
+        <section>
+            <div class="category-head">
+                <h1>Kinh tế</h1>
+            </div>
+
+            <section class="layout-news">
+                <article class="featured-card">
+                    <img src="../images/kinhte_featured.jpg" alt="Kinh tế">
+                    <div class="card-content">
+                        <h2>Cửa hàng bán lẻ tăng khuyến mãi để kích cầu mua sắm</h2>
+                        <p class="summary">Nhiều mặt hàng điện tử, thời trang và đồ gia dụng được giảm giá.</p>
+                        <p class="time">15/5/2026, 08:30</p>
+                        <details>
+                            <summary class="read-more">Đọc tiếp</summary>
+                            <div class="article-body">
+                                <p>Các nhà bán lẻ kỳ vọng chương trình ưu đãi sẽ thúc đẩy sức mua vào dịp cuối tuần.</p>
+                                <p>Người tiêu dùng nên so sánh giá và kiểm tra chính sách bảo hành trước khi mua.</p>
+                            </div>
+                        </details>
+                    </div>
+                </article>
+
+                <div class="right-col">
+                    <article class="side-card">
+                        <img src="../images/kinhte_side1.jpg" alt="Online">
+                        <div class="card-content">
+                            <h3>Doanh nghiệp nhỏ đẩy mạnh bán hàng online</h3>
+                            <p class="summary">Kênh trực tuyến giúp cửa hàng tiếp cận khách hàng mới và giảm chi phí mặt bằng.</p>
+                            <details>
+                                <summary class="read-more">Đọc tiếp</summary>
+                                <p>Nhiều chủ shop sử dụng mạng xã hội, sàn thương mại điện tử và website riêng để giới thiệu sản phẩm.</p>
+                                <p>Bán hàng online giúp doanh nghiệp nhỏ mở rộng thị trường với chi phí hợp lý.</p>
+                            </details>
+                        </div>
+                    </article>
+
+                    <article class="side-card">
+                        <img src="../images/kinhte_side2.jpg" alt="Tài chính">
+                        <div class="card-content">
+                            <h3>Người trẻ quan tâm hơn đến quản lý chi tiêu cá nhân</h3>
+                            <p class="summary">Nhiều bạn trẻ ghi chép thu nhập, chi phí và lập mục tiêu tiết kiệm.</p>
+                            <details>
+                                <summary class="read-more">Đọc tiếp</summary>
+                                <p>Quản lý chi tiêu giúp người trẻ chủ động hơn trong học tập, công việc và cuộc sống.</p>
+                                <p>Việc tiết kiệm từ sớm giúp chuẩn bị tốt hơn cho các mục tiêu tương lai.</p>
+                            </details>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <h2 class="section-title">Tin kinh tế khác</h2>
+
+            <section class="news-list">
+                <article class="list-card">
+                    <img src="../images/kinhte_list1.jpg" alt="Thực phẩm">
+                    <div>
+                        <h3>Giá thực phẩm ổn định sau kỳ nghỉ</h3>
+                        <p class="summary">Nguồn cung hàng hóa dồi dào giúp giá cả tại nhiều chợ không biến động mạnh.</p>
+                        <details>
+                            <summary class="read-more">Đọc tiếp</summary>
+                            <p>Các mặt hàng thiết yếu như rau củ, thịt cá và trứng sữa được cung ứng đầy đủ.</p>
+                            <p>Người tiêu dùng có nhiều lựa chọn với mức giá phù hợp.</p>
+                        </details>
+                    </div>
+                </article>
+
+                <article class="list-card">
+                    <img src="../images/kinhte_list2.jpg" alt="Thanh toán">
+                    <div>
+                        <h3>Thanh toán không tiền mặt ngày càng phổ biến</h3>
+                        <p class="summary">Ví điện tử và mã QR được nhiều cửa hàng, quán ăn và siêu thị áp dụng.</p>
+                        <details>
+                            <summary class="read-more">Đọc tiếp</summary>
+                            <p>Thanh toán không tiền mặt giúp giao dịch nhanh chóng, tiện lợi và dễ kiểm soát chi tiêu.</p>
+                            <p>Người dùng cần bảo mật tài khoản để tránh rủi ro khi giao dịch trực tuyến.</p>
+                        </details>
+                    </div>
+                </article>
+            </section>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 News 24h</p>
+    </footer>
+
+    <!-- Form đăng nhập -->
+    <div class="modal-bg" id="loginModal">
+        <div class="modal auth-modal">
+            <span class="close-btn" onclick="closeModal()">&times;</span>
+            <h2>Chào mừng trở lại</h2>
+
+            <div class="form-group">
+                <label>Email của bạn</label>
+                <input type="email" id="loginEmail" placeholder="example@gmail.com">
+            </div>
+
+            <div class="form-group">
+                <label>Mật khẩu</label>
+                <input type="password" id="loginPassword" placeholder="••••••••">
+            </div>
+
+            <div class="forgot-row">
+                <a onclick="forgotPassword()">Quên mật khẩu?</a>
+            </div>
+
+            <button class="auth-submit" onclick="login()">Đăng nhập</button>
+
+            <div class="social-title">Hoặc đăng nhập với</div>
+            <div class="social-login">
+                <button class="social-btn" onclick="openSocialForm('Google')">
+                    <img src="../images/google.svg" width="20" alt="Google">
+                </button>
+                <button class="social-btn" onclick="openSocialForm('Facebook')">
+                    <img src="../images/facebook.svg" width="20" alt="Facebook">
+                </button>
+            </div>
+
+            <p class="switch-form">Bạn chưa có tài khoản? <a onclick="switchToRegister()">Đăng ký ngay</a></p>
+            <p class="message" id="loginMessage"></p>
+        </div>
+    </div>
+
+    <!-- Form đăng ký -->
+    <div class="modal-bg" id="registerModal">
+        <div class="modal auth-modal">
+            <span class="close-btn" onclick="closeModal()">&times;</span>
+            <h2>Tạo tài khoản mới</h2>
+
+            <div class="form-group">
+                <label>Họ và tên</label>
+                <input type="text" id="registerUsername" placeholder="Nguyễn Văn A">
+            </div>
+
+            <div class="form-group">
+                <label>Email</label>
+                <input type="email" id="registerEmail" placeholder="example@gmail.com">
+            </div>
+
+            <div class="form-group">
+                <label>Mật khẩu</label>
+                <input type="password" id="registerPassword" placeholder="••••••••">
+            </div>
+
+            <button class="auth-submit" onclick="register()">Đăng ký tài khoản</button>
+
+            <div class="social-title">Hoặc đăng ký với</div>
+            <div class="social-login">
+                <button class="social-btn" onclick="openSocialForm('Google')">
+                    <img src="../images/google.svg" width="20" alt="Google">
+                </button>
+                <button class="social-btn" onclick="openSocialForm('Facebook')">
+                    <img src="../images/facebook.svg" width="20" alt="Facebook">
+                </button>
+            </div>
+
+            <p class="switch-form">Đã có tài khoản? <a onclick="switchToLogin()">Đăng nhập ngay</a></p>
+            <p class="message" id="registerMessage"></p>
+        </div>
+    </div>
+
+    <!-- Form đăng nhập mạng xã hội (Social Login) -->
+    <div class="modal-bg" id="socialModal">
+        <div class="modal auth-modal">
+            <span class="close-btn" onclick="closeModal()">&times;</span>
+            <h2 id="socialTitle">Tiếp tục với Social</h2>
+            
+            <div class="form-group">
+                <label>Họ và tên</label>
+                <input type="text" id="socialName" placeholder="Tên hiển thị">
+            </div>
+
+            <div class="form-group">
+                <label>Email</label>
+                <input type="email" id="socialEmail" placeholder="email@social.com">
+            </div>
+
+            <div class="form-group">
+                <label>Số điện thoại</label>
+                <input type="tel" id="socialPhone" placeholder="0123 456 789">
+            </div>
+
+            <button class="auth-submit" onclick="socialLogin()">Hoàn tất đăng nhập</button>
+            <p class="message" id="socialMessage"></p>
+        </div>
+    </div>
+
+    <script src="../JS/script.js"></script>
+</body>
+</html>

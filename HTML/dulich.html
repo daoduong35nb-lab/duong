@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Du lịch - News 24h</title>
+    <link rel="stylesheet" href="../CSS/style.css">
+</head>
+<body>
+    <header class="top-header">
+        <div class="top-inner">
+            <div class="logo">News 24h</div>
+
+            <div class="header-right">
+                <div class="search-box">
+                    <input type="text" placeholder="Tìm kiếm tin tức...">
+                    <button>Tìm</button>
+                </div>
+
+                <div class="auth-buttons" id="authButtons">
+                    <button onclick="openLogin()">Đăng nhập</button>
+                    <button onclick="openRegister()">Đăng ký</button>
+                </div>
+
+                <div class="auth-buttons hidden" id="userButtons">
+                    <span id="helloUser"></span>
+                    <button onclick="logout()">Đăng xuất</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <nav class="main-menu">
+        <ul>
+            <li><a href="index.html">Trang chủ</a></li>
+            <li><a href="thoisu.html">Thời sự</a></li>
+            <li><a href="thethao.html">Thể thao</a></li>
+            <li><a href="congnghe.html">Công nghệ</a></li>
+            <li><a href="giaitri.html">Giải trí</a></li>
+            <li><a href="thegioi.html">Thế giới</a></li>
+            <li><a href="doisong.html">Đời sống</a></li>
+            <li><a href="dulich.html">Du lịch</a></li>
+            <li><a href="kinhte.html">Kinh tế</a></li>
+            <li><a href="giaoduc.html">Giáo dục</a></li>
+            <li><a href="lienhe.html">Liên hệ</a></li>
+        </ul>
+    </nav>
+
+    <main class="container">
+        <div class="profile-box" id="profileBox">
+            <h3>Thông tin tài khoản cá nhân</h3>
+            <p><b>Tên đăng nhập:</b> <span id="profileName"></span></p>
+            <p><b>Trạng thái:</b> Đang đăng nhập</p>
+        </div>
+
+        <section>
+            <div class="category-head">
+                <h1>Du lịch</h1>
+            </div>
+
+            <section class="layout-news">
+                <article class="featured-card">
+                    <img src="../images/thoisu_list3.jpg" alt="Du lịch">
+                    <div class="card-content">
+                        <h2>Gợi ý lịch trình 2 ngày 1 đêm cho chuyến đi cuối tuần</h2>
+                        <p class="summary">Chọn điểm đến gần, tối ưu thời gian di chuyển và ưu tiên trải nghiệm đặc trưng.</p>
+                        <p class="time">15/5/2026, 11:20</p>
+                        <details>
+                            <summary class="read-more">Đọc tiếp</summary>
+                            <div class="article-body">
+                                <p>Ngày đầu nên dành cho tham quan các điểm nổi bật, buổi tối trải nghiệm ẩm thực địa phương.</p>
+                                <p>Ngày thứ hai ưu tiên hoạt động nhẹ nhàng, mua quà và quay về sớm để tránh kẹt xe.</p>
+                            </div>
+                        </details>
+                    </div>
+                </article>
+
+                <div class="right-col">
+                    <article class="side-card">
+                        <img src="../images/thoisu_side1.jpg" alt="Ẩm thực">
+                        <div class="card-content">
+                            <h3>Ẩm thực địa phương: trải nghiệm không thể bỏ lỡ</h3>
+                            <p class="summary">Mỗi vùng miền có món đặc sản riêng, phù hợp khẩu vị nhiều du khách.</p>
+                            <details>
+                                <summary class="read-more">Đọc tiếp</summary>
+                                <p>Du khách nên tìm hiểu trước món nổi bật và chọn quán có đánh giá tốt.</p>
+                                <p>Ưu tiên vệ sinh an toàn thực phẩm và hỏi giá trước khi gọi món.</p>
+                            </details>
+                        </div>
+                    </article>
+
+                    <article class="side-card">
+                        <img src="../images/thoisu_side2.jpg" alt="Mẹo du lịch">
+                        <div class="card-content">
+                            <h3>Mẹo chuẩn bị hành lý gọn nhẹ</h3>
+                            <p class="summary">Chỉ mang đồ cần thiết, ưu tiên quần áo dễ phối và vật dụng nhỏ gọn.</p>
+                            <details>
+                                <summary class="read-more">Đọc tiếp</summary>
+                                <p>Cuộn quần áo giúp tiết kiệm chỗ, dùng túi phân loại để dễ lấy đồ.</p>
+                                <p>Đừng quên sạc dự phòng, giấy tờ tùy thân và thuốc cơ bản.</p>
+                            </details>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <h2 class="section-title">Tin du lịch khác</h2>
+
+            <section class="news-list">
+                <article class="list-card">
+                    <img src="../images/thoisu_list1.jpg" alt="Check-in">
+                    <div>
+                        <h3>Địa điểm check-in mới thu hút giới trẻ</h3>
+                        <p class="summary">Không gian xanh, góc chụp đẹp và nhiều hoạt động trải nghiệm.</p>
+                        <details>
+                            <summary class="read-more">Đọc tiếp</summary>
+                            <p>Nên đi vào sáng sớm hoặc chiều muộn để tránh nắng gắt và đông người.</p>
+                            <p>Giữ vệ sinh chung và tuân thủ nội quy điểm tham quan.</p>
+                        </details>
+                    </div>
+                </article>
+
+                <article class="list-card">
+                    <img src="../images/kinhte_list1.jpg" alt="Chi phí">
+                    <div>
+                        <h3>Kinh nghiệm săn vé rẻ và tiết kiệm chi phí</h3>
+                        <p class="summary">Đặt sớm, linh hoạt ngày đi và theo dõi ưu đãi của hãng.</p>
+                        <details>
+                            <summary class="read-more">Đọc tiếp</summary>
+                            <p>So sánh nhiều kênh đặt vé, đọc kỹ điều kiện đổi trả và hành lý.</p>
+                            <p>Ưu tiên chỗ ở gần trung tâm để giảm chi phí di chuyển.</p>
+                        </details>
+                    </div>
+                </article>
+            </section>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 News 24h</p>
+    </footer>
+
+    <div class="modal-bg" id="loginModal">
+        <div class="modal auth-modal">
+            <span class="close-btn" onclick="closeModal()">&times;</span>
+            <h2>Chào mừng trở lại</h2>
+
+            <div class="form-group">
+                <label>Email của bạn</label>
+                <input type="email" id="loginEmail" placeholder="example@gmail.com">
+            </div>
+
+            <div class="form-group">
+                <label>Mật khẩu</label>
+                <input type="password" id="loginPassword" placeholder="••••••••">
+            </div>
+
+            <div class="forgot-row">
+                <a onclick="forgotPassword()">Quên mật khẩu?</a>
+            </div>
+
+            <button class="auth-submit" onclick="login()">Đăng nhập</button>
+
+            <div class="social-title">Hoặc đăng nhập với</div>
+            <div class="social-login">
+                <button class="social-btn" onclick="openSocialForm('Google')">
+                    <img src="../images/google.svg" width="20" alt="Google">
+                </button>
+                <button class="social-btn" onclick="openSocialForm('Facebook')">
+                    <img src="../images/facebook.svg" width="20" alt="Facebook">
+                </button>
+            </div>
+
+            <p class="switch-form">Bạn chưa có tài khoản? <a onclick="switchToRegister()">Đăng ký ngay</a></p>
+            <p class="message" id="loginMessage"></p>
+        </div>
+    </div>
+
+    <div class="modal-bg" id="registerModal">
+        <div class="modal auth-modal">
+            <span class="close-btn" onclick="closeModal()">&times;</span>
+            <h2>Tạo tài khoản mới</h2>
+
+            <div class="form-group">
+                <label>Họ và tên</label>
+                <input type="text" id="registerUsername" placeholder="Nguyễn Văn A">
+            </div>
+
+            <div class="form-group">
+                <label>Email</label>
+                <input type="email" id="registerEmail" placeholder="example@gmail.com">
+            </div>
+
+            <div class="form-group">
+                <label>Mật khẩu</label>
+                <input type="password" id="registerPassword" placeholder="••••••••">
+            </div>
+
+            <button class="auth-submit" onclick="register()">Đăng ký tài khoản</button>
+
+            <div class="social-title">Hoặc đăng ký với</div>
+            <div class="social-login">
+                <button class="social-btn" onclick="openSocialForm('Google')">
+                    <img src="../images/google.svg" width="20" alt="Google">
+                </button>
+                <button class="social-btn" onclick="openSocialForm('Facebook')">
+                    <img src="../images/facebook.svg" width="20" alt="Facebook">
+                </button>
+            </div>
+
+            <p class="switch-form">Đã có tài khoản? <a onclick="switchToLogin()">Đăng nhập ngay</a></p>
+            <p class="message" id="registerMessage"></p>
+        </div>
+    </div>
+
+    <div class="modal-bg" id="socialModal">
+        <div class="modal auth-modal">
+            <span class="close-btn" onclick="closeModal()">&times;</span>
+            <h2 id="socialTitle">Tiếp tục với Social</h2>
+
+            <div class="form-group">
+                <label>Họ và tên</label>
+                <input type="text" id="socialName" placeholder="Tên hiển thị">
+            </div>
+
+            <div class="form-group">
+                <label>Email</label>
+                <input type="email" id="socialEmail" placeholder="email@social.com">
+            </div>
+
+            <div class="form-group">
+                <label>Số điện thoại</label>
+                <input type="tel" id="socialPhone" placeholder="0123 456 789">
+            </div>
+
+            <button class="auth-submit" onclick="socialLogin()">Hoàn tất đăng nhập</button>
+            <p class="message" id="socialMessage"></p>
+        </div>
+    </div>
+
+    <script src="../JS/script.js"></script>
+</body>
+</html>

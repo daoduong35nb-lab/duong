@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>News 24h - Trang chủ</title>
+    <link rel="stylesheet" href="../CSS/style.css">
+</head>
+<body>
+    <header class="top-header">
+        <div class="top-inner">
+            <div class="logo">News 24h</div>
+
+            <div class="header-right">
+                <div class="search-box">
+                    <input type="text" placeholder="Tìm kiếm tin tức...">
+                    <button>Tìm</button>
+                </div>
+
+                <div class="auth-buttons" id="authButtons">
+                    <button onclick="openLogin()">Đăng nhập</button>
+                    <button onclick="openRegister()">Đăng ký</button>
+                </div>
+
+                <div class="auth-buttons hidden" id="userButtons">
+                    <span id="helloUser"></span>
+                    <button onclick="logout()">Đăng xuất</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <nav class="main-menu">
+        <ul>
+            <li><a href="index.html">Trang chủ</a></li>
+            <li><a href="thoisu.html">Thời sự</a></li>
+            <li><a href="thethao.html">Thể thao</a></li>
+            <li><a href="congnghe.html">Công nghệ</a></li>
+            <li><a href="giaitri.html">Giải trí</a></li>
+            <li><a href="thegioi.html">Thế giới</a></li>
+            <li><a href="doisong.html">Đời sống</a></li>
+            <li><a href="dulich.html">Du lịch</a></li>
+            <li><a href="kinhte.html">Kinh tế</a></li>
+            <li><a href="giaoduc.html">Giáo dục</a></li>
+            <li><a href="lienhe.html">Liên hệ</a></li>
+        </ul>
+    </nav>
+
+    <main class="container">
+        <div class="profile-box" id="profileBox">
+            <h3>Thông tin tài khoản cá nhân</h3>
+            <p><b>Tên đăng nhập:</b> <span id="profileName"></span></p>
+            <p><b>Trạng thái:</b> Đang đăng nhập</p>
+        </div>
+
+        <section>
+            <div class="category-head">
+                <h1>Tin nổi bật hôm nay</h1>
+            </div>
+
+            <section class="layout-news">
+                <article class="featured-card">
+                    <img src="../images/featured_news.jpg" alt="Tin tức">
+                    <div class="card-content">
+                        <h2>News 24h cập nhật tin tức mới nhất trong ngày</h2>
+                        <p class="summary">Trang chủ tổng hợp nhanh các tin tức nổi bật thuộc nhiều lĩnh vực như thời sự, thể thao, công nghệ, giải trí, kinh tế và giáo dục.</p>
+                        <p class="time">15/5/2026, 08:00</p>
+                        <details>
+                            <summary class="read-more">Đọc tiếp</summary>
+                            <div class="article-body">
+                                <p>News 24h là trang báo điện tử demo, giúp người đọc theo dõi các thông tin mới nhất trong ngày.</p>
+                                <p>Các chuyên mục được tách thành từng trang riêng để dễ quản lý code và dễ mở rộng nội dung.</p>
+                                <p>Người dùng có thể bấm vào menu phía trên để chuyển sang từng chuyên mục cụ thể.</p>
+                            </div>
+                        </details>
+                    </div>
+                </article>
+
+                <div class="right-col">
+                    <article class="side-card">
+                        <img src="../images/thoisu_featured.jpg" alt="Báo chí">
+                        <div class="card-content">
+                            <h3>Thời sự trong ngày</h3>
+                            <p class="summary">Những vấn đề xã hội, giao thông và đời sống được cập nhật liên tục.</p>
+                            <details>
+                                <summary class="read-more">Đọc tiếp</summary>
+                                <div class="article-body">
+                                    <p>Chuyên mục Thời sự mang đến cái nhìn toàn cảnh về các sự kiện đang diễn ra trong nước và quốc tế.</p>
+                                    <p>Bạn có thể theo dõi chi tiết tại trang Thời sự của chúng tôi.</p>
+                                    <a href="thoisu.html" style="color: #9f224e; font-weight: bold; text-decoration: none;">Chuyển đến trang Thời sự →</a>
+                                </div>
+                            </details>
+                        </div>
+                    </article>
+
+                    <article class="side-card">
+                        <img src="../images/congnghe_featured.jpg" alt="Công nghệ">
+                        <div class="card-content">
+                            <h3>Công nghệ mới</h3>
+                            <p class="summary">Tin tức về AI, thiết bị, bảo mật và xu hướng số.</p>
+                            <details>
+                                <summary class="read-more">Đọc tiếp</summary>
+                                <div class="article-body">
+                                    <p>Khám phá thế giới công nghệ thay đổi từng ngày với những đột phá mới nhất về trí tuệ nhân tạo và thiết bị thông minh.</p>
+                                    <a href="congnghe.html" style="color: #9f224e; font-weight: bold; text-decoration: none;">Chuyển đến trang Công nghệ →</a>
+                                </div>
+                            </details>
+                        </div>
+                    </article>
+                </div>
+            </section>
+            <h2 class="section-title">Tin tức khác</h2>
+
+            <section class="news-list">
+                <article class="list-card">
+                    <img src="../images/giaoduc_featured.jpg" alt="Giáo dục">
+                    <div>
+                        <h3>Phương pháp học tập mới cho sinh viên</h3>
+                        <p class="summary">Các chuyên gia giáo dục chia sẻ về cách tối ưu hóa thời gian học tập.</p>
+                        <details>
+                            <summary class="read-more">Đọc tiếp</summary>
+                            <p>Học tập hiệu quả đòi hỏi sự kết hợp giữa lý thuyết và thực hành, cùng với việc quản lý thời gian khoa học.</p>
+                        </details>
+                    </div>
+                </article>
+
+                <article class="list-card">
+                    <img src="../images/kinhte_featured.jpg" alt="Kinh tế">
+                    <div>
+                        <h3>Thị trường tài chính biến động nhẹ</h3>
+                        <p class="summary">Các chỉ số chứng khoán có sự điều chỉnh trong phiên giao dịch sáng nay.</p>
+                        <details>
+                            <summary class="read-more">Đọc tiếp</summary>
+                            <p>Các nhà đầu tư đang thận trọng quan sát các động thái mới từ ngân hàng trung ương.</p>
+                        </details>
+                    </div>
+                </article>
+
+                <article class="list-card">
+                    <img src="../images/thethao_featured.jpg" alt="Thể thao">
+                    <div>
+                        <h3>Giải bóng đá vô địch quốc gia sắp khởi tranh</h3>
+                        <p class="summary">Các đội bóng đang hoàn tất khâu chuẩn bị cuối cùng cho mùa giải mới.</p>
+                        <details>
+                            <summary class="read-more">Đọc tiếp</summary>
+                            <p>Người hâm mộ đang rất mong chờ những màn trình diễn kịch tính từ các câu lạc bộ hàng đầu.</p>
+                        </details>
+                    </div>
+                </article>
+            </section>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 News 24h - Trang web đọc báo demo</p>
+    </footer>
+
+    <!-- Form đăng nhập -->
+    <div class="modal-bg" id="loginModal">
+        <div class="modal auth-modal">
+            <span class="close-btn" onclick="closeModal()">&times;</span>
+            <h2>Chào mừng trở lại</h2>
+
+            <div class="form-group">
+                <label>Email của bạn</label>
+                <input type="email" id="loginEmail" placeholder="example@gmail.com">
+            </div>
+
+            <div class="form-group">
+                <label>Mật khẩu</label>
+                <input type="password" id="loginPassword" placeholder="••••••••">
+            </div>
+
+            <div class="forgot-row">
+                <a onclick="forgotPassword()">Quên mật khẩu?</a>
+            </div>
+
+            <button class="auth-submit" onclick="login()">Đăng nhập</button>
+
+            <div class="social-title">Hoặc đăng nhập với</div>
+            <div class="social-login">
+                <button class="social-btn" onclick="openSocialForm('Google')">
+                    <img src="../images/google.svg" width="20" alt="Google">
+                </button>
+                <button class="social-btn" onclick="openSocialForm('Facebook')">
+                    <img src="../images/facebook.svg" width="20" alt="Facebook">
+                </button>
+            </div>
+
+            <p class="switch-form">Bạn chưa có tài khoản? <a onclick="switchToRegister()">Đăng ký ngay</a></p>
+            <p class="message" id="loginMessage"></p>
+        </div>
+    </div>
+
+    <!-- Form đăng ký -->
+    <div class="modal-bg" id="registerModal">
+        <div class="modal auth-modal">
+            <span class="close-btn" onclick="closeModal()">&times;</span>
+            <h2>Tạo tài khoản mới</h2>
+
+            <div class="form-group">
+                <label>Họ và tên</label>
+                <input type="text" id="registerUsername" placeholder="Nguyễn Văn A">
+            </div>
+
+            <div class="form-group">
+                <label>Email</label>
+                <input type="email" id="registerEmail" placeholder="example@gmail.com">
+            </div>
+
+            <div class="form-group">
+                <label>Mật khẩu</label>
+                <input type="password" id="registerPassword" placeholder="••••••••">
+            </div>
+
+            <button class="auth-submit" onclick="register()">Đăng ký tài khoản</button>
+
+            <div class="social-title">Hoặc đăng ký với</div>
+            <div class="social-login">
+                <button class="social-btn" onclick="openSocialForm('Google')">
+                    <img src="../images/google.svg" width="20" alt="Google">
+                </button>
+                <button class="social-btn" onclick="openSocialForm('Facebook')">
+                    <img src="../images/facebook.svg" width="20" alt="Facebook">
+                </button>
+            </div>
+
+            <p class="switch-form">Đã có tài khoản? <a onclick="switchToLogin()">Đăng nhập ngay</a></p>
+            <p class="message" id="registerMessage"></p>
+        </div>
+    </div>
+
+    <!-- Form đăng nhập mạng xã hội (Social Login) -->
+    <div class="modal-bg" id="socialModal">
+        <div class="modal auth-modal">
+            <span class="close-btn" onclick="closeModal()">&times;</span>
+            <h2 id="socialTitle">Tiếp tục với Social</h2>
+            
+            <div class="form-group">
+                <label>Họ và tên</label>
+                <input type="text" id="socialName" placeholder="Tên hiển thị">
+            </div>
+
+            <div class="form-group">
+                <label>Email</label>
+                <input type="email" id="socialEmail" placeholder="email@social.com">
+            </div>
+
+            <div class="form-group">
+                <label>Số điện thoại</label>
+                <input type="tel" id="socialPhone" placeholder="0123 456 789">
+            </div>
+
+            <button class="auth-submit" onclick="socialLogin()">Hoàn tất đăng nhập</button>
+            <p class="message" id="socialMessage"></p>
+        </div>
+    </div>
+
+    <script src="../JS/script.js"></script>
+</body>
+</html>

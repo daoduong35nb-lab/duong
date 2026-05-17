@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thể thao - News 24h</title>
+    <link rel="stylesheet" href="../CSS/style.css">
+</head>
+<body>
+    <header class="top-header">
+        <div class="top-inner">
+            <div class="logo">News 24h</div>
+
+            <div class="header-right">
+                <div class="search-box">
+                    <input type="text" placeholder="Tìm kiếm tin tức...">
+                    <button>Tìm</button>
+                </div>
+
+                <div class="auth-buttons" id="authButtons">
+                    <button onclick="openLogin()">Đăng nhập</button>
+                    <button onclick="openRegister()">Đăng ký</button>
+                </div>
+
+                <div class="auth-buttons hidden" id="userButtons">
+                    <span id="helloUser"></span>
+                    <button onclick="logout()">Đăng xuất</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <nav class="main-menu">
+        <ul>
+            <li><a href="index.html">Trang chủ</a></li>
+            <li><a href="thoisu.html">Thời sự</a></li>
+            <li><a href="thethao.html">Thể thao</a></li>
+            <li><a href="congnghe.html">Công nghệ</a></li>
+            <li><a href="giaitri.html">Giải trí</a></li>
+            <li><a href="thegioi.html">Thế giới</a></li>
+            <li><a href="doisong.html">Đời sống</a></li>
+            <li><a href="dulich.html">Du lịch</a></li>
+            <li><a href="kinhte.html">Kinh tế</a></li>
+            <li><a href="giaoduc.html">Giáo dục</a></li>
+            <li><a href="lienhe.html">Liên hệ</a></li>
+        </ul>
+    </nav>
+
+    <main class="container">
+        <div class="profile-box" id="profileBox">
+            <h3>Thông tin tài khoản cá nhân</h3>
+            <p><b>Tên đăng nhập:</b> <span id="profileName"></span></p>
+            <p><b>Trạng thái:</b> Đang đăng nhập</p>
+        </div>
+
+        <section>
+            <div class="category-head">
+                <h1>Thể thao</h1>
+            </div>
+
+            <section class="layout-news">
+                <article class="featured-card">
+                    <img src="../images/thethao_featured.jpg" alt="Bóng đá">
+                    <div class="card-content">
+                        <h2>Đội bóng trẻ giành chiến thắng trong trận cầu kịch tính</h2>
+                        <p class="summary">Trận đấu diễn ra hấp dẫn với nhiều pha tấn công tốc độ.</p>
+                        <p class="time">15/5/2026, 08:30</p>
+                        <details>
+                            <summary class="read-more">Đọc tiếp</summary>
+                            <div class="article-body">
+                                <p>Ngay từ đầu trận, hai đội nhập cuộc với tốc độ cao. Đội chủ nhà kiểm soát bóng tốt hơn nhưng đội khách cũng có nhiều pha phản công nguy hiểm.</p>
+                                <p>Bàn thắng quyết định ở cuối hiệp hai giúp đội bóng trẻ giành chiến thắng quan trọng.</p>
+                            </div>
+                        </details>
+                    </div>
+                </article>
+
+                <div class="right-col">
+                    <article class="side-card">
+                        <img src="../images/thethao_side1.jpg" alt="Cầu thủ">
+                        <div class="card-content">
+                            <h3>Câu lạc bộ địa phương chiêu mộ tiền đạo trẻ</h3>
+                            <p class="summary">Tiền đạo 19 tuổi được kỳ vọng tăng sức mạnh hàng công.</p>
+                            <details>
+                                <summary class="read-more">Đọc tiếp</summary>
+                                <p>Cầu thủ trẻ gây ấn tượng ở giải trẻ nhờ tốc độ, khả năng dứt điểm và tinh thần thi đấu quyết liệt.</p>
+                                <p>Ban huấn luyện kỳ vọng anh sẽ sớm hòa nhập với đội hình chính.</p>
+                            </details>
+                        </div>
+                    </article>
+
+                    <article class="side-card">
+                        <img src="../images/thethao_side2.jpg" alt="Cầu lông">
+                        <div class="card-content">
+                            <h3>Giải cầu lông học sinh thu hút hàng trăm vận động viên</h3>
+                            <p class="summary">Giải đấu tạo sân chơi rèn luyện sức khỏe cho học sinh.</p>
+                            <details>
+                                <summary class="read-more">Đọc tiếp</summary>
+                                <p>Các trận đấu diễn ra sôi nổi with nhiều nội dung như đơn nam, đơn nữ và đôi nam nữ.</p>
+                                <p>Giải đấu góp phần khuyến khích phong trào thể thao học đường.</p>
+                            </details>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <h2 class="section-title">Tin thể thao khác</h2>
+
+            <section class="news-list">
+                <article class="list-card">
+                    <img src="../images/thethao_list1.jpg" alt="Tennis">
+                    <div>
+                        <h3>Tay vợt trẻ gây bất ngờ tại giải mở rộng</h3>
+                        <p class="summary">Vận động viên trẻ vượt qua đối thủ nhiều kinh nghiệm sau ba set căng thẳng.</p>
+                        <details>
+                            <summary class="read-more">Đọc tiếp</summary>
+                            <p>Trận đấu kéo dài gần ba giờ với nhiều pha đôi công bền bỉ.</p>
+                            <p>Chiến thắng này giúp tay vợt trẻ có thêm sự tự tin trong các giải tiếp theo.</p>
+                        </details>
+                    </div>
+                </article>
+
+                <article class="list-card">
+                    <img src="../images/thethao_list2.jpg" alt="Bóng rổ">
+                    <div>
+                        <h3>Đội bóng rổ trường đại học vô địch giải sinh viên</h3>
+                        <p class="summary">Chiến thắng thuyết phục giúp đội bóng lần đầu giành cúp.</p>
+                        <details>
+                            <summary class="read-more">Đọc tiếp</summary>
+                            <p>Đội bóng rổ thi đấu chắc chắn, phối hợp tốt và tận dụng hiệu quả các cơ hội ghi điểm.</p>
+                            <p>Chiến thắng là thành quả của quá trình tập luyện nghiêm túc trong nhiều tháng.</p>
+                        </details>
+                    </div>
+                </article>
+            </section>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 News 24h</p>
+    </footer>
+
+    <!-- Form đăng nhập -->
+    <div class="modal-bg" id="loginModal">
+        <div class="modal auth-modal">
+            <span class="close-btn" onclick="closeModal()">&times;</span>
+            <h2>Chào mừng trở lại</h2>
+
+            <div class="form-group">
+                <label>Email của bạn</label>
+                <input type="email" id="loginEmail" placeholder="example@gmail.com">
+            </div>
+
+            <div class="form-group">
+                <label>Mật khẩu</label>
+                <input type="password" id="loginPassword" placeholder="••••••••">
+            </div>
+
+            <div class="forgot-row">
+                <a onclick="forgotPassword()">Quên mật khẩu?</a>
+            </div>
+
+            <button class="auth-submit" onclick="login()">Đăng nhập</button>
+
+            <div class="social-title">Hoặc đăng nhập với</div>
+            <div class="social-login">
+                <button class="social-btn" onclick="openSocialForm('Google')">
+                    <img src="../images/google.svg" width="20" alt="Google">
+                </button>
+                <button class="social-btn" onclick="openSocialForm('Facebook')">
+                    <img src="../images/facebook.svg" width="20" alt="Facebook">
+                </button>
+            </div>
+
+            <p class="switch-form">Bạn chưa có tài khoản? <a onclick="switchToRegister()">Đăng ký ngay</a></p>
+            <p class="message" id="loginMessage"></p>
+        </div>
+    </div>
+
+    <!-- Form đăng ký -->
+    <div class="modal-bg" id="registerModal">
+        <div class="modal auth-modal">
+            <span class="close-btn" onclick="closeModal()">&times;</span>
+            <h2>Tạo tài khoản mới</h2>
+
+            <div class="form-group">
+                <label>Họ và tên</label>
+                <input type="text" id="registerUsername" placeholder="Nguyễn Văn A">
+            </div>
+
+            <div class="form-group">
+                <label>Email</label>
+                <input type="email" id="registerEmail" placeholder="example@gmail.com">
+            </div>
+
+            <div class="form-group">
+                <label>Mật khẩu</label>
+                <input type="password" id="registerPassword" placeholder="••••••••">
+            </div>
+
+            <button class="auth-submit" onclick="register()">Đăng ký tài khoản</button>
+
+            <div class="social-title">Hoặc đăng ký với</div>
+            <div class="social-login">
+                <button class="social-btn" onclick="openSocialForm('Google')">
+                    <img src="../images/google.svg" width="20" alt="Google">
+                </button>
+                <button class="social-btn" onclick="openSocialForm('Facebook')">
+                    <img src="../images/facebook.svg" width="20" alt="Facebook">
+                </button>
+            </div>
+
+            <p class="switch-form">Đã có tài khoản? <a onclick="switchToLogin()">Đăng nhập ngay</a></p>
+            <p class="message" id="registerMessage"></p>
+        </div>
+    </div>
+
+    <!-- Form đăng nhập mạng xã hội (Social Login) -->
+    <div class="modal-bg" id="socialModal">
+        <div class="modal auth-modal">
+            <span class="close-btn" onclick="closeModal()">&times;</span>
+            <h2 id="socialTitle">Tiếp tục với Social</h2>
+            
+            <div class="form-group">
+                <label>Họ và tên</label>
+                <input type="text" id="socialName" placeholder="Tên hiển thị">
+            </div>
+
+            <div class="form-group">
+                <label>Email</label>
+                <input type="email" id="socialEmail" placeholder="email@social.com">
+            </div>
+
+            <div class="form-group">
+                <label>Số điện thoại</label>
+                <input type="tel" id="socialPhone" placeholder="0123 456 789">
+            </div>
+
+            <button class="auth-submit" onclick="socialLogin()">Hoàn tất đăng nhập</button>
+            <p class="message" id="socialMessage"></p>
+        </div>
+    </div>
+
+    <script src="../JS/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đời sống - News 24h</title>
+    <link rel="stylesheet" href="../CSS/style.css">
+</head>
+<body>
+    <header class="top-header">
+        <div class="top-inner">
+            <div class="logo">News 24h</div>
+
+            <div class="header-right">
+                <div class="search-box">
+                    <input type="text" placeholder="Tìm kiếm tin tức...">
+                    <button>Tìm</button>
+                </div>
+
+                <div class="auth-buttons" id="authButtons">
+                    <button onclick="openLogin()">Đăng nhập</button>
+                    <button onclick="openRegister()">Đăng ký</button>
+                </div>
+
+                <div class="auth-buttons hidden" id="userButtons">
+                    <span id="helloUser"></span>
+                    <button onclick="logout()">Đăng xuất</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <nav class="main-menu">
+        <ul>
+            <li><a href="index.html">Trang chủ</a></li>
+            <li><a href="thoisu.html">Thời sự</a></li>
+            <li><a href="thethao.html">Thể thao</a></li>
+            <li><a href="congnghe.html">Công nghệ</a></li>
+            <li><a href="giaitri.html">Giải trí</a></li>
+            <li><a href="thegioi.html">Thế giới</a></li>
+            <li><a href="doisong.html">Đời sống</a></li>
+            <li><a href="dulich.html">Du lịch</a></li>
+            <li><a href="kinhte.html">Kinh tế</a></li>
+            <li><a href="giaoduc.html">Giáo dục</a></li>
+            <li><a href="lienhe.html">Liên hệ</a></li>
+        </ul>
+    </nav>
+
+    <main class="container">
+        <div class="profile-box" id="profileBox">
+            <h3>Thông tin tài khoản cá nhân</h3>
+            <p><b>Tên đăng nhập:</b> <span id="profileName"></span></p>
+            <p><b>Trạng thái:</b> Đang đăng nhập</p>
+        </div>
+
+        <section>
+            <div class="category-head">
+                <h1>Đời sống</h1>
+            </div>
+
+            <section class="layout-news">
+                <article class="featured-card">
+                    <img src="../images/giaoduc_featured.jpg" alt="Đời sống">
+                    <div class="card-content">
+                        <h2>Thói quen tốt giúp cân bằng công việc và cuộc sống</h2>
+                        <p class="summary">Ngủ đủ, vận động đều và quản lý thời gian giúp giảm căng thẳng.</p>
+                        <p class="time">15/5/2026, 10:05</p>
+                        <details>
+                            <summary class="read-more">Đọc tiếp</summary>
+                            <div class="article-body">
+                                <p>Nhiều người bắt đầu từ những thay đổi nhỏ như uống đủ nước, đi bộ 20 phút mỗi ngày và hạn chế thức khuya.</p>
+                                <p>Việc lập kế hoạch theo tuần giúp ưu tiên việc quan trọng và có thời gian nghỉ ngơi hợp lý.</p>
+                            </div>
+                        </details>
+                    </div>
+                </article>
+
+                <div class="right-col">
+                    <article class="side-card">
+                        <img src="../images/kinhte_list1.jpg" alt="Chi tiêu">
+                        <div class="card-content">
+                            <h3>Mẹo chi tiêu thông minh cho gia đình trẻ</h3>
+                            <p class="summary">Lập ngân sách, theo dõi hóa đơn và ưu tiên nhu cầu thiết yếu.</p>
+                            <details>
+                                <summary class="read-more">Đọc tiếp</summary>
+                                <p>Gia đình nên phân bổ theo nhóm: ăn uống, nhà ở, học tập, dự phòng và giải trí.</p>
+                                <p>Thói quen ghi chép giúp nhận ra các khoản chi nhỏ nhưng cộng lại khá lớn.</p>
+                            </details>
+                        </div>
+                    </article>
+
+                    <article class="side-card">
+                        <img src="../images/congnghe_list1.jpg" alt="Kỹ năng số">
+                        <div class="card-content">
+                            <h3>Kỹ năng số cơ bản cho người mới bắt đầu</h3>
+                            <p class="summary">Biết quản lý mật khẩu, sao lưu dữ liệu và sử dụng email an toàn.</p>
+                            <details>
+                                <summary class="read-more">Đọc tiếp</summary>
+                                <p>Nên bật xác thực 2 lớp và tránh dùng chung một mật khẩu cho nhiều tài khoản.</p>
+                                <p>Thói quen sao lưu giúp giảm rủi ro mất dữ liệu khi đổi điện thoại hoặc hỏng máy.</p>
+                            </details>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <h2 class="section-title">Tin đời sống khác</h2>
+
+            <section class="news-list">
+                <article class="list-card">
+                    <img src="../images/thoisu_list2.jpg" alt="Cộng đồng">
+                    <div>
+                        <h3>Hoạt động cộng đồng lan tỏa tinh thần sẻ chia</h3>
+                        <p class="summary">Nhiều nhóm thiện nguyện hỗ trợ suất ăn, sách vở và vật dụng cho người khó khăn.</p>
+                        <details>
+                            <summary class="read-more">Đọc tiếp</summary>
+                            <p>Những chương trình nhỏ nhưng đều đặn giúp tạo tác động tích cực lâu dài.</p>
+                            <p>Người tham gia được khuyến khích đóng góp phù hợp với điều kiện cá nhân.</p>
+                        </details>
+                    </div>
+                </article>
+
+                <article class="list-card">
+                    <img src="../images/giaoduc_list2.jpg" alt="Sức khỏe">
+                    <div>
+                        <h3>Ăn uống lành mạnh: bắt đầu từ bữa sáng</h3>
+                        <p class="summary">Bữa sáng đủ chất giúp duy trì năng lượng, cải thiện tập trung và tâm trạng.</p>
+                        <details>
+                            <summary class="read-more">Đọc tiếp</summary>
+                            <p>Có thể ưu tiên đạm, rau xanh, trái cây và hạn chế đồ ngọt.</p>
+                            <p>Uống nước đầy đủ cũng giúp cơ thể hoạt động hiệu quả hơn.</p>
+                        </details>
+                    </div>
+                </article>
+            </section>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 News 24h</p>
+    </footer>
+
+    <div class="modal-bg" id="loginModal">
+        <div class="modal auth-modal">
+            <span class="close-btn" onclick="closeModal()">&times;</span>
+            <h2>Chào mừng trở lại</h2>
+
+            <div class="form-group">
+                <label>Email của bạn</label>
+                <input type="email" id="loginEmail" placeholder="example@gmail.com">
+            </div>
+
+            <div class="form-group">
+                <label>Mật khẩu</label>
+                <input type="password" id="loginPassword" placeholder="••••••••">
+            </div>
+
+            <div class="forgot-row">
+                <a onclick="forgotPassword()">Quên mật khẩu?</a>
+            </div>
+
+            <button class="auth-submit" onclick="login()">Đăng nhập</button>
+
+            <div class="social-title">Hoặc đăng nhập với</div>
+            <div class="social-login">
+                <button class="social-btn" onclick="openSocialForm('Google')">
+                    <img src="../images/google.svg" width="20" alt="Google">
+                </button>
+                <button class="social-btn" onclick="openSocialForm('Facebook')">
+                    <img src="../images/facebook.svg" width="20" alt="Facebook">
+                </button>
+            </div>
+
+            <p class="switch-form">Bạn chưa có tài khoản? <a onclick="switchToRegister()">Đăng ký ngay</a></p>
+            <p class="message" id="loginMessage"></p>
+        </div>
+    </div>
+
+    <div class="modal-bg" id="registerModal">
+        <div class="modal auth-modal">
+            <span class="close-btn" onclick="closeModal()">&times;</span>
+            <h2>Tạo tài khoản mới</h2>
+
+            <div class="form-group">
+                <label>Họ và tên</label>
+                <input type="text" id="registerUsername" placeholder="Nguyễn Văn A">
+            </div>
+
+            <div class="form-group">
+                <label>Email</label>
+                <input type="email" id="registerEmail" placeholder="example@gmail.com">
+            </div>
+
+            <div class="form-group">
+                <label>Mật khẩu</label>
+                <input type="password" id="registerPassword" placeholder="••••••••">
+            </div>
+
+            <button class="auth-submit" onclick="register()">Đăng ký tài khoản</button>
+
+            <div class="social-title">Hoặc đăng ký với</div>
+            <div class="social-login">
+                <button class="social-btn" onclick="openSocialForm('Google')">
+                    <img src="../images/google.svg" width="20" alt="Google">
+                </button>
+                <button class="social-btn" onclick="openSocialForm('Facebook')">
+                    <img src="../images/facebook.svg" width="20" alt="Facebook">
+                </button>
+            </div>
+
+            <p class="switch-form">Đã có tài khoản? <a onclick="switchToLogin()">Đăng nhập ngay</a></p>
+            <p class="message" id="registerMessage"></p>
+        </div>
+    </div>
+
+    <div class="modal-bg" id="socialModal">
+        <div class="modal auth-modal">
+            <span class="close-btn" onclick="closeModal()">&times;</span>
+            <h2 id="socialTitle">Tiếp tục với Social</h2>
+
+            <div class="form-group">
+                <label>Họ và tên</label>
+                <input type="text" id="socialName" placeholder="Tên hiển thị">
+            </div>
+
+            <div class="form-group">
+                <label>Email</label>
+                <input type="email" id="socialEmail" placeholder="email@social.com">
+            </div>
+
+            <div class="form-group">
+                <label>Số điện thoại</label>
+                <input type="tel" id="socialPhone" placeholder="0123 456 789">
+            </div>
+
+            <button class="auth-submit" onclick="socialLogin()">Hoàn tất đăng nhập</button>
+            <p class="message" id="socialMessage"></p>
+        </div>
+    </div>
+
+    <script src="../JS/script.js"></script>
+</body>
+</html>
